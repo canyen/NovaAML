@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35794129/README.md)
+
 # NovaAML
 
 NovaAML hỗ trợ chuyên viên phòng, chống rửa tiền (AML) phân tích mạng lưới giao dịch và ưu tiên điều tra theo tài khoản. Giải pháp bổ sung cho hệ thống giám sát giao dịch (TMS) của ngân hàng, công ty fintech và tổ chức trung gian thanh toán.
